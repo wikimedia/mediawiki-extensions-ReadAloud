@@ -1,8 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"readaloud-read-aloud": "اُچی آواز نال پڑھو"
+	"readaloud-desc": "موجودہ صفحے کوں بلند آواز پڑھݨ کیتے بٹن شامل کریندے",
+	"readaloud-read-aloud": "اُچی آواز نال پڑھو",
+	"readaloud-pause-reading": "پڑھݨ روکو"
 }
